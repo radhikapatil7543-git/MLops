@@ -1,0 +1,14 @@
+2026-05-01 18:27:13,095 - INFO - Job started
+2026-05-01 18:27:13,103 - INFO - Config loaded and validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-01 18:27:13,122 - INFO - Rows loaded: 10000
+2026-05-01 18:27:13,122 - INFO - Computing rolling mean
+2026-05-01 18:27:13,124 - INFO - Generating signals
+2026-05-01 18:27:13,125 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.4989), 'latency_ms': 30, 'seed': 42, 'status': 'success'}
+2026-05-01 18:27:13,125 - INFO - Job ended successfully
+2026-05-01 19:57:28,650 - INFO - Job started
+2026-05-01 19:57:28,658 - INFO - Config loaded and validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-05-01 19:57:28,679 - INFO - Rows loaded: 10000
+2026-05-01 19:57:28,679 - INFO - Computing rolling mean
+2026-05-01 19:57:28,684 - INFO - Generating signals
+2026-05-01 19:57:28,685 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.4989), 'latency_ms': 35, 'seed': 42, 'status': 'success'}
+2026-05-01 19:57:28,685 - INFO - Job ended successfully
